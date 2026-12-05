@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   collect:
@@ -26,6 +26,20 @@ jobs:
 
       - name: Collect extended data
         run: python scripts/collect_extended_data.py
+
+      - name: Save data to repository
+        run: |
+          mkdir -p results/extended
+          cp -r extended_data/. results/extended/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results/extended/
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update extended racing data"
+            git push origin HEAD:main
+          fi
 
       - name: Upload results
         if: always()
