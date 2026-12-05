@@ -1,0 +1,74 @@
+[
+  {
+    "race_id": "202507020607",
+    "type": "race_info",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "result",
+    "status": "ok",
+    "rows": 9
+  },
+  {
+    "race_id": "202507020607",
+    "type": "corner",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "lap_time",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "win",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "show",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "bracket",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "quinella",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "wide",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "exacta",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "trio",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507020607",
+    "type": "trifecta",
+    "status": "ok",
+    "rows": 1
+  }
+]

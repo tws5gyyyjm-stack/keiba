@@ -1,0 +1,74 @@
+[
+  {
+    "race_id": "202507050407",
+    "type": "race_info",
+    "status": "error",
+    "error": "競走記号を特定できませんでした: ['見習騎手', '定量', '15頭', '本賞金:800,320,200,120,80万円']"
+  },
+  {
+    "race_id": "202507050407",
+    "type": "result",
+    "status": "ok",
+    "rows": 15
+  },
+  {
+    "race_id": "202507050407",
+    "type": "corner",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "lap_time",
+    "status": "error",
+    "error": "競走記号を特定できませんでした: ['見習騎手', '定量', '15頭', '本賞金:800,320,200,120,80万円']"
+  },
+  {
+    "race_id": "202507050407",
+    "type": "win",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "show",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "bracket",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "quinella",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "wide",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "exacta",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "trio",
+    "status": "ok",
+    "rows": 1
+  },
+  {
+    "race_id": "202507050407",
+    "type": "trifecta",
+    "status": "ok",
+    "rows": 1
+  }
+]
