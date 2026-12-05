@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch timestamped public JRA odds for one race; never substitute stale snapshots."""
 import datetime as dt, json, pathlib, re, time, urllib.parse, urllib.request
-ID="202608040711"
+ID="202607040211"
 OUT=pathlib.Path("results/live_odds")
 OUT.mkdir(parents=True,exist_ok=True)
 headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36",
