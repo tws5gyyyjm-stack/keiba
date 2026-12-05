@@ -21,6 +21,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
+          pip install "git+https://github.com/KeibaAI-developer/keiba-domain.git"
           pip install "git+https://github.com/KeibaAI-developer/keiba-scraping.git@develop"
 
       - name: Collect extended data
