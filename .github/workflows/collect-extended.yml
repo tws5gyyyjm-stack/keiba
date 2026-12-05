@@ -2,14 +2,24 @@ name: Extended Racing Data Collection
 
 on:
   workflow_dispatch:
+    inputs:
+      race_ids:
+        description: "Race IDs separated by spaces"
+        required: true
+        type: string
+        default: "202306050911 202505021211"
 
 permissions:
   contents: write
 
+concurrency:
+  group: extended-racing-data
+  cancel-in-progress: false
+
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 120
 
     steps:
       - uses: actions/checkout@v4
@@ -25,10 +35,16 @@ jobs:
           pip install "git+https://github.com/KeibaAI-developer/keiba-scraping.git@develop"
 
       - name: Collect extended data
+        env:
+          RACE_IDS: ${{ inputs.race_ids }}
         run: python scripts/collect_extended_data.py
 
       - name: Save data to repository
+        if: always()
         run: |
+          if [ ! -d extended_data ]; then
+            exit 0
+          fi
           mkdir -p results/extended
           cp -r extended_data/. results/extended/
           git config user.name "github-actions[bot]"
